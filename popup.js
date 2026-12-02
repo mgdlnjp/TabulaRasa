@@ -10,6 +10,12 @@ const IA = [
   { nom: 'DeepSeek', c: '#4d6bfe', url: 'https://chat.deepseek.com/', fr: 'Données → Tout supprimer', en: 'Data → Delete all chats' },
   { nom: 'Perplexity', c: '#20808d', url: 'https://www.perplexity.ai/library', fr: '⋯ → Supprimer', en: '⋯ → Delete' },
   { nom: 'Meta AI', c: '#0866ff', url: 'https://www.meta.ai/', fr: 'Données → Tout supprimer', en: 'Data & privacy → Delete all' },
+  { nom: 'Microsoft 365 Copilot', c: '#5b5fc7', url: 'https://myaccount.microsoft.com/settingsandprivacy/privacy', fr: 'Historique Copilot → Supprimer', en: 'Copilot interaction history → Delete' },
+  { nom: 'Google Assistant', c: '#34a853', url: 'https://myactivity.google.com/product/assistant', fr: 'Supprimer → Toute la période', en: 'Delete → All time' },
+  { nom: 'Alexa', c: '#00a8e1', url: 'https://www.amazon.com/alexa-privacy/apd/rvh', fr: 'Tout l’historique → Tout supprimer', en: 'All history → Delete all' },
+  { nom: 'HuggingChat', c: '#ff9d00', url: 'https://huggingface.co/chat/settings', fr: 'Supprimer toutes les conversations', en: 'Delete all conversations' },
+  { nom: 'Duck.ai', c: '#de5833', url: 'https://duck.ai/', fr: '🔥 → Supprimer les chats', en: '🔥 → Delete chats' },
+  { nom: 'Venice', c: '#c2410c', url: 'https://venice.ai/', fr: 'Réglages → Delete Chat History', en: 'Settings → Delete Chat History' },
 ];
 
 document.getElementById('liste').replaceChildren(...IA.map((ia) => {
