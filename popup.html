@@ -1,0 +1,40 @@
+<!doctype html>
+<html>
+<head><meta charset="utf-8"><link rel="stylesheet" href="popup.css"></head>
+<body>
+  <header>
+    <h1>Tabula Rasa</h1>
+    <p data-t="intro"></p>
+  </header>
+
+  <section class="carte claude">
+    <div class="ligne">
+      <span class="pastille" style="background:#d97757">C</span>
+      <div class="nom"><b>Claude</b><small data-t="auto"></small></div>
+    </div>
+    <div class="options">
+      <label><input type="checkbox" id="garderFavoris" checked> <span data-t="keepStarred"></span></label>
+      <label><input type="checkbox" id="garderProjets" checked> <span data-t="keepProjects"></span></label>
+    </div>
+    <div id="etape-depart"><button class="btn" id="analyser" data-t="analyze"></button></div>
+    <div id="etape-analyse" hidden>
+      <div id="orgs"></div>
+      <label class="confirm"><span data-t="typeDelete"></span><input id="mot" autocomplete="off" spellcheck="false" placeholder="DELETE"></label>
+      <div class="actions">
+        <button class="btn sec" id="annuler" data-t="cancel"></button>
+        <button class="btn danger" id="supprimer" disabled></button>
+      </div>
+    </div>
+    <div id="etape-progres" hidden>
+      <div class="progres"><i id="rempli"></i></div>
+      <p id="texteProgres" class="note"></p>
+    </div>
+    <p id="message" class="note" hidden></p>
+  </section>
+
+  <h2 data-t="others"></h2>
+  <ul id="autres"></ul>
+  <p class="pied" data-t="footer"></p>
+  <script src="popup.js"></script>
+</body>
+</html>
