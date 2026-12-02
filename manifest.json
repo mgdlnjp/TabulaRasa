@@ -1,15 +1,22 @@
 {
   "manifest_version": 3,
   "name": "Tabula Rasa",
-  "version": "1.0.0",
-  "description": "Erase your AI chatbot history in one place: automatic for Claude, direct links to the official delete-all pages for the others.",
-  "permissions": ["scripting", "storage"],
-  "host_permissions": ["https://claude.ai/*"],
-  "background": { "service_worker": "background.js" },
+  "version": "2.0.0",
+  "description": "One click to the page where each AI chatbot lets you delete all your conversations.",
   "action": {
     "default_title": "Tabula Rasa",
     "default_popup": "popup.html",
-    "default_icon": { "16": "icons/16.png", "32": "icons/32.png", "48": "icons/48.png", "128": "icons/128.png" }
+    "default_icon": {
+      "16": "icons/16.png",
+      "32": "icons/32.png",
+      "48": "icons/48.png",
+      "128": "icons/128.png"
+    }
   },
-  "icons": { "16": "icons/16.png", "32": "icons/32.png", "48": "icons/48.png", "128": "icons/128.png" }
+  "icons": {
+    "16": "icons/16.png",
+    "32": "icons/32.png",
+    "48": "icons/48.png",
+    "128": "icons/128.png"
+  }
 }
